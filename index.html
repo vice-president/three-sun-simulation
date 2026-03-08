@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3-Body Stars Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="sim-wrap">
+      <div id="sim3d" aria-label="3D three-body simulation"></div>
+    </section>
+
+    <aside class="panel">
+      <h1>3-Body Stars Lab</h1>
+      <p class="sub">Three sun simulation with live physics + camera controls.</p>
+
+      <div class="row buttons">
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="resetBtn" type="button">Reset</button>
+        <button id="randomBtn" type="button">Randomize</button>
+      </div>
+
+      <div class="row buttons">
+        <button id="presetFigure8" type="button">Figure-8</button>
+        <button id="presetBinary" type="button">Binary + 1</button>
+        <button id="presetChaos" type="button">Chaotic</button>
+      </div>
+
+      <div id="controls"></div>
+
+      <p class="hint">Drag to orbit, wheel to zoom. Higher simulation speed can become chaotic (that is expected).</p>
+    </aside>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
