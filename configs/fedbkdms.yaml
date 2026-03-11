@@ -1,0 +1,30 @@
+seed: 42
+device: cuda
+num_classes: 10
+sequence_length: 1024
+
+training:
+  rounds: 30
+  local_epochs: 2
+  server_distill_epochs: 1
+  batch_size: 128
+  lr_client: 0.001
+  lr_server: 0.0003
+  alpha_ce: 1.0
+  alpha_logit: 0.7
+  alpha_feature: 0.4
+  temperature: 2.0
+  hard_ratio: 0.2
+
+clients:
+  - id: factory_a
+    model: tiny
+  - id: factory_b
+    model: small
+  - id: factory_c
+    model: medium
+
+paths:
+  data_root: data
+  output_root: outputs/fedbkdms
+  dataset_npz: data/raw/CWRU_Bearing_NumPy-master/CWRU_dataset_12k.npz

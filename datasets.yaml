@@ -1,0 +1,5 @@
+datasets:
+  - name: cwru_bearing_numpy
+    url: https://github.com/srigas/CWRU_Bearing_NumPy/archive/refs/heads/master.zip
+    output: data/raw/cwru_bearing_numpy.zip
+    extract: true
